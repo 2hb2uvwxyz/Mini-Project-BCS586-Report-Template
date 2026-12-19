@@ -5,19 +5,18 @@ This template follows the **VTU Project Report Formatting Guidelines** (A4, Time
 ---
 
 ## Where to Edit & Compile
+## Where to Edit & Compile
 
-1. **LetX (Recommended Cloud Editor — Free Unlimited Collaborators):**
-   - Download this repository as a `.zip` (**Code -> Download ZIP**).
-   - Sign in at [LetX](https://letx.app), click **+ New Project -> Upload project as zip**, and upload the `.zip` file.
-   - Click **Share** to invite all team members to edit simultaneously in real time (free plan includes unlimited collaborators and 40 compiles/day).
-   - Use the built-in **Lexi** assistant at the bottom of the editor to help format tables, verify citations, or resolve build errors.
+1. **LetX (Recommended Online Editor — Free Unlimited Collaborators):**
+   - **Option A (Import from GitHub):** Click **Fork** at the top-right of this GitHub page, sign in at [LetX](https://letx.app), click **+ New -> From GitHub**, and select your forked repository.
+   - **Option B (Upload ZIP):** Click **Code -> Download ZIP** on this page, sign in at [LetX](https://letx.app), and choose **Upload a zip**.
+   - Click **Share** inside LetX to invite all teammates for real-time editing (free tier includes unlimited collaborators and 40 compiles/day).
 
-2. **Overleaf (Alternative Cloud Backup):**
-   - Import the same `.zip` into **Overleaf** (note: Overleaf's free tier limits projects to 1 collaborator and enforces compile-time limits).
+2. **Overleaf (Secondary Cloud Option):**
+   - Upload the `.zip` to Overleaf (free tier limits projects to 1 collaborator and enforces compile-time limits).
 
-3. **Offline Backup (TeXstudio):**
-   - Compiles offline in **TeXstudio** using `pdfLaTeX` + `Biber`.
-
+3. **TeXstudio (Local Offline Option):**
+   - Clone locally using `git clone https://github.com/2hb2uvwxyz/Mini-Project-BCS586-Report-Template.git` and compile with `pdfLaTeX` + `Biber`.
 
 ---
 
