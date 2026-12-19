@@ -16,6 +16,6 @@ Search for `% TODO:` and update each folder:
 
 - **`cert cov dcl ack abs/`** (`01_title.tex` to `05_abstract.tex`): Add your title in ALL CAPS, student names/USNs, guide, and panel member. Keep the abstract strictly under 100 words on a single page and remove unused domain blocks.
 - **`img/`**: Replace `system_architecture.png` and `output_screen.png` with your own diagrams and screenshots.
-- **`chapter/00_abbr.tex`**: List only used acronyms in strict alphabetical order.
 - **`chapter/`** (`01_introduction.tex` to `05_conclusion_and_future_work.tex`): Add objectives, literature survey, specs, your matching domain block (`Option A`–`D`), algorithm, links, test cases, and results.
 - **`bib/references.bib`**: Replace sample citations with your surveyed papers and keep only cited entries.
+- **`chapter/00_abbr.tex`**: List only used acronyms in strict alphabetical order.
