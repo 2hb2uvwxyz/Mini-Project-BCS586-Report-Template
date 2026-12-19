@@ -15,7 +15,8 @@ You can compile this template locally (TeXstudio, VS Code + LaTeX Workshop) or i
 1. Click **Code → Download ZIP** at the top of this repository.
 2. Upload the `.zip` archive into your online LaTeX editor (e.g., **New Project → Upload a zip** on [LetX](https://letx.app "letx.app")) or extract it locally.
 3. Invite your teammates via the editor's **Share** option to collaborate in real time.
-4. Set `report_main.tex` as the root document and compile (using `pdfLaTeX` + `Biber`).
+4. Compile using `report_main.tex` as the main document (detected automatically in online editors like LetX; in local editors like TeXstudio, open `report_main.tex` and choose **Options → Root Document → Set Current Document as Explicit Root** before building).
+
 
 ---
 
