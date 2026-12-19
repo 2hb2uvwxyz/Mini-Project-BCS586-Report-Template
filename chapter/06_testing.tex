@@ -1,0 +1,27 @@
+\chapter{TESTING}
+
+\noindent [Explain the purpose of testing and the tools used, e.g., JUnit, PyTest, Selenium, Postman or manual testing.]
+
+\section{Testing Methodology}
+\begin{itemize}
+	\item \textbf{Unit Testing:} [Each module / function was tested independently.]
+	\item \textbf{Integration Testing:} [Modules were combined and tested to check that they work together.]
+	\item \textbf{System Testing:} [The complete system was tested against the requirements in Chapter 3.]
+	\item \textbf{User Acceptance Testing:} [The system was tested by end users to confirm it meets their needs.]
+\end{itemize}
+
+\section{Test Cases}
+\begin{table}[h!]
+	\centering
+	\caption{Test Cases}
+	\label{tab:test_cases}
+	\begin{tabular}{|>{\centering\arraybackslash}p{1.2cm}|>{\raggedright\arraybackslash}p{2.9cm}|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{1.5cm}|}
+		\hline
+		\rowcolor[HTML]{D9E2F3}
+		\textbf{TC ID} & \multicolumn{1}{c|}{\textbf{Test Description}} & \multicolumn{1}{c|}{\textbf{Input}} & \multicolumn{1}{c|}{\textbf{\parbox[c]{2.5cm}{\centering Expected\\Output}}} & \multicolumn{1}{c|}{\textbf{Actual Output}} & \multicolumn{1}{c|}{\textbf{Status}} \\ \hline
+		TC01 & [Login with valid credentials] & [Valid username \& password] & [Dashboard opens] & [Result] & Pass \\ \hline
+		TC02 & [Login with wrong password] & [Invalid password] & [Error message shown] & [Result] & Pass \\ \hline
+		TC03 & [Submit form with empty fields] & [Empty fields] & [Validation message shown] & [Result] & Pass \\ \hline
+		TC04 & [Feature under test] & [Input] & [Expected result] & [Result] & [Pass / Fail] \\ \hline
+	\end{tabular}
+\end{table}

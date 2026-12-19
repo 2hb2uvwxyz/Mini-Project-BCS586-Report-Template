@@ -1,0 +1,53 @@
+\chapter{IMPLEMENTATION}
+
+\noindent [Describe how the design was implemented. Mention the technologies, folder structure and the role of each module.]
+
+\section{Modules}
+
+\subsection{[Module 1 -- e.g., User Authentication Module]}
+\noindent [Describe the purpose, input, processing and output of this module.]
+
+\subsection{[Module 2 -- e.g., Data Management Module]}
+\noindent [Describe the purpose, input, processing and output of this module.]
+
+\subsection{[Module 3 -- e.g., Report Generation Module]}
+\noindent [Describe the purpose, input, processing and output of this module.]
+
+\section{Algorithms}
+\noindent [Write the main algorithm(s) or logic of the system, step by step, in pseudocode form.]
+
+\begin{algorithm}[h!]
+	\caption{[Algorithm Name -- e.g., User Login]}
+	\label{alg:main_algo}
+	\begin{algorithmic}[1]
+		\REQUIRE [Username $U$, Password $P$]
+		\ENSURE [Access granted / Error message]
+		\STATE Read $U$ and $P$ from the login form
+		\IF{$U$ or $P$ is empty}
+		\STATE Display an error message and stop
+		\ENDIF
+		\STATE Fetch the stored password hash $H$ for $U$ from the database
+		\IF{$\text{hash}(P) == H$}
+		\STATE Create a session and open the dashboard
+		\ELSE
+		\STATE Display ``Invalid username or password''
+		\ENDIF
+	\end{algorithmic}
+\end{algorithm}
+
+\section{Code Snippets}
+\noindent [Include only the important parts of the code (not the full program). Explain each snippet in 2--3 lines below it.]
+
+\vspace{0.2cm}
+\noindent\begin{minipage}{\textwidth}
+	\noindent \textbf{Snippet 5.1: [Snippet Name -- e.g., Database Connection]}
+	\begin{lstlisting}[language=Python]
+def get_user(username):
+	conn = db.connect()
+	cursor = conn.cursor()
+	sql = "SELECT * FROM users WHERE username = %s"
+	cursor.execute(sql, (username,))
+	return cursor.fetchone()
+	\end{lstlisting}
+	\noindent [Explanation of the code snippet in 2--3 lines.]
+\end{minipage}

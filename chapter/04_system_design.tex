@@ -1,0 +1,131 @@
+\chapter{SYSTEM DESIGN}
+
+\noindent [Explain the high-level and low-level design of the system using diagrams. Every diagram must be numbered, captioned and explained in the text.]
+
+\section{System Architecture}
+
+[Explain the major components of the system and how they interact, as shown in Figure~\ref{fig:sys_arch}.]
+
+\begin{figure}[h!]
+	\centering
+	\fbox{%
+		\includegraphics[width=0.85\textwidth]{system_architecture.png}%
+	}
+	\caption{System Architecture}
+	\label{fig:sys_arch}
+\end{figure}
+
+\section{Data Flow Diagrams}
+
+\subsection{DFD Level 0 (Context Diagram)}
+[Explain the context-level data flow shown in Figure~\ref{fig:dfd0}.]
+
+\begin{figure}[h!]
+	\centering
+	\fbox{%
+		\includegraphics[width=0.8\textwidth]{dfd_level0.png}%
+	}
+	\caption{Data Flow Diagram -- Level 0}
+	\label{fig:dfd0}
+\end{figure}
+
+\subsection{DFD Level 1}
+[Explain the detailed processes and data stores shown in Figure~\ref{fig:dfd1}.]
+
+\begin{figure}[h!]
+	\centering
+	\fbox{%
+		\includegraphics[width=0.85\textwidth]{dfd_level1.png}%
+	}
+	\caption{Data Flow Diagram -- Level 1}
+	\label{fig:dfd1}
+\end{figure}
+
+\section{Flowchart}
+[Explain the step-by-step control flow illustrated in Figure~\ref{fig:flowchart}.]
+
+\begin{figure}[h!]
+	\centering
+	\fbox{%
+		\includegraphics[width=0.75\textwidth]{flowchart.png}%
+	}
+	\caption{Flowchart of the Proposed System}
+	\label{fig:flowchart}
+\end{figure}
+
+\section{UML Diagrams}
+
+\subsection{Use Case Diagram}
+[Describe the actors and use cases shown in Figure~\ref{fig:use_case}.]
+
+\begin{figure}[h!]
+	\centering
+	\fbox{%
+		\includegraphics[width=0.8\textwidth]{use_case.png}%
+	}
+	\caption{Use Case Diagram}
+	\label{fig:use_case}
+\end{figure}
+
+\subsection{Class Diagram}
+[Describe the classes, attributes, methods, and relationships shown in Figure~\ref{fig:class_diag}.]
+
+\begin{figure}[h!]
+	\centering
+	\fbox{%
+		\includegraphics[width=0.85\textwidth]{class_diagram.png}%
+	}
+	\caption{Class Diagram}
+	\label{fig:class_diag}
+\end{figure}
+
+\subsection{Sequence Diagram}
+[Describe the time-ordered interaction between objects shown in Figure~\ref{fig:seq_diag}.]
+
+\begin{figure}[h!]
+	\centering
+	\fbox{%
+		\includegraphics[width=0.85\textwidth]{sequence_diagram.png}%
+	}
+	\caption{Sequence Diagram}
+	\label{fig:seq_diag}
+\end{figure}
+
+\section{Database Design}
+% Include the ER diagram and describe the structure of each table. Skip this section if your project does not use a database.
+[Describe the database schema and entity relationships illustrated in Figure~\ref{fig:er_diag} and Table~\ref{tab:db_table1}.]
+
+\begin{figure}[h!]
+	\centering
+	\fbox{%
+		\includegraphics[width=0.8\textwidth]{er_diagram.png}%
+	}
+	\caption{ER Diagram}
+	\label{fig:er_diag}
+\end{figure}
+
+\begin{table}[h!]
+	\centering
+	\caption{[Table Name] Table Structure}
+	\label{tab:db_table1}
+	\begin{tabularx}{\textwidth}{|c|l|l|l|X|}
+		\hline
+		\rowcolor[HTML]{D9E2F3}
+		\textbf{Sl. No.} & \multicolumn{1}{c|}{\textbf{Field Name}} & \multicolumn{1}{c|}{\textbf{Data Type}} & \multicolumn{1}{c|}{\textbf{Constraint}} & \multicolumn{1}{c|}{\textbf{Description}} \\ \hline
+		1 & [user\_id] & [INT] & [Primary Key] & [Unique ID of the user] \\ \hline
+		2 & [name] & [VARCHAR(50)] & [Not Null] & [Name of the user] \\ \hline
+		3 & [email] & [VARCHAR(100)] & [Unique] & [Email address] \\ \hline
+	\end{tabularx}
+\end{table}
+
+\section{User Interface Design}
+[Describe the layout of the main screens and the navigation between them, as shown in Figure~\ref{fig:ui_design}.]
+
+\begin{figure}[h!]
+	\centering
+	\fbox{%
+		\includegraphics[width=0.85\textwidth]{ui_wireframe.png}%
+	}
+	\caption{User Interface Design}
+	\label{fig:ui_design}
+\end{figure}
