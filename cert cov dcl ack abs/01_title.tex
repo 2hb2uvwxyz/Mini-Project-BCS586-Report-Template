@@ -1,66 +1,40 @@
-% Title page 
 \clearpage
-\thispagestyle{empty} % Suppressed page number on cover/title page per VTU standard
-
-% Margins are (Left 1.25", Right 1", Top/Bottom 0.75")
-% 0.80 times of margins = inner thick border , -0.05 thin
-% outer border      0.95       0.75             0.55
-% inner border      1.00       0.80             0.60
-% double border
-\begin{tikzpicture}[remember picture, overlay]
-	% Outer Thin Line
-	\draw[line width=0.5pt] 
-	([shift={(0.95in,-0.55in)}]current page.north west) 
-	rectangle 
-	([shift={(-0.75in,0.55in)}]current page.south east);
-	
-	% Inner Thick Line
-	\draw[line width=2.5pt] 
-	([shift={(1.00in,-0.60in)}]current page.north west) 
-	rectangle 
-	([shift={(-0.80in,0.60in)}]current page.south east);
-\end{tikzpicture}
+\thispagestyle{empty}
 
 \begin{center}
-	{\fontsize{16}{20}\selectfont \textbf{VISVESVARAYA TECHNOLOGICAL UNIVERSITY}} \\		
-	{\fontsize{12}{14}\selectfont ``JNANA SANGAMA'', BELAGAVI - 590 018, KARNATAKA, INDIA} \\
+	{\fontsize{16}{20}\selectfont \textbf{VISVESVARAYA TECHNOLOGICAL UNIVERSITY}} \\
+	{\fontsize{11}{14}\selectfont ``Jnana Sangama'', Belagavi -- 590018, Karnataka} \\
 	\vfill
-	\includegraphics[width=2.8cm]{vtu_logo.png} \\
+	\includegraphics[width=3.1cm]{vtu_logo.png} \\
 	\vfill
-	{\normalsize \textbf{A MINI PROJECT REPORT (BCS586) ON}} \\
-	\vspace{0.15cm}
-	
-	% TODO: Replace below with your Mini Project Title in ALL CAPS
-	\parbox{0.85\textwidth}{\centering \large \textbf{PROJECT TITLE IN ALL CAPS}} \\
-	
+	{\normalsize A Mini Project Report on} \\
+	\vspace{0.2cm}
+	\parbox{0.85\textwidth}{\centering \fontsize{15}{18}\selectfont \textbf{``\ProjectTitle''}} \\
 	\vfill
-	{\normalsize \textbf{Submitted by}} \\
-	\vspace{0.15cm}
-	
-	% TODO: Enter Team Member Names and USNs (2HB24CSXXX or 2HB25CS4XX). Comment out unused rows if fewer than 4 members.
-	\begin{tabular}{p{7.5cm} l}
-		\textbf{1. Student Name 1} & \textbf{2HB2ABCDEF} \\
-		\textbf{2. Student Name 2} & \textbf{2HB2GHIJLK} \\
-		\textbf{3. Student Name 3} & \textbf{2HB2MNOPQR} \\
-		\textbf{4. Student Name 4} & \textbf{2HB2UVWXYZ} \\
-	\end{tabular} \\
-	\vfill
-	Submitted in partial fulfillment of the requirements for the V Semester of \\
+	\textit{Submitted in partial fulfilment of the requirements for the award of the degree of} \\
 	\vspace{0.15cm}
 	{\large \textbf{BACHELOR OF ENGINEERING}} \\
-	\textbf{IN} \\
-	{\large \textbf{Computer Science and Engineering}} \\
+	in \\
+	{\large \textbf{\Branch}} \\
 	\vfill
-	\textbf{Under the guidance of} \\		
-	\vspace{0.15cm}
-	
-	% TODO: Replace below with your Project Guide's Name and Designation (e.g., Assistant Professor / Associate Professor / Professor)
-	\textbf{Guide Name} \\
-	Designation, Department of Computer Science and Engineering \\
+	\textit{Submitted by} \\
+	\vspace{0.25cm}
+	\begin{tabular}{p{7.5cm} l}
+		\textbf{\StudentOneName} & \textbf{\StudentOneUSN} \\[0.15cm]
+		\textbf{\StudentTwoName} & \textbf{\StudentTwoUSN} \\[0.15cm]
+		\textbf{\StudentThreeName} & \textbf{\StudentThreeUSN} \\[0.15cm]
+		\textbf{\StudentFourName} & \textbf{\StudentFourUSN} \\
+	\end{tabular} \\
 	\vfill
-	\includegraphics[width=2.5cm]{college_logo.png} \\
+	\textit{Under the guidance of} \\
 	\vspace{0.15cm}
-	\textbf{Department of Computer Science and Engineering} \\
-	\textbf{Anuvartik Mirji Bharatesh Institute of Technology, Belagavi, Karnataka} \\
-	\textbf{Academic Year 2026 -- 2027}
+	\textbf{\GuideName} \\
+	\GuideDesignation, Dept. of \Branch \\
+	\vfill
+	\includegraphics[width=2.8cm]{college_logo.png} \\
+	\vspace{0.2cm}
+	\textbf{DEPARTMENT OF \BranchUpper} \\
+	\textbf{ANUVARTIK MIRJI BHARATESH INSTITUTE OF TECHNOLOGY} \\
+	Belagavi, Karnataka \\
+	\textbf{\AcademicYear}
 \end{center}
