@@ -1,132 +1,190 @@
-
-
-
-
-
-% ==============================================================================
-% IMPORTANT: Read readme.md for step-by-step instructions before editing!
-% ==============================================================================
-
-
-
-
-
-% Typing on one side only
 \documentclass[12pt, a4paper, oneside]{report}
 
-% Times New Roman
+% --- Core Formatting (VTU & AMBIT Standard) ---
 \usepackage{times}
-
-% Margins (Left 1.25", Right 1", Top/Bottom 0.75")
 \usepackage[left=1.25in, right=1in, top=0.75in, bottom=0.75in]{geometry}
-
-% 1.5 Spacing & Justified Text
 \usepackage{setspace}
 \onehalfspacing
 \usepackage{ragged2e}
-
-% Required Packages
 \usepackage[utf8]{inputenc}
-\usepackage{amsmath, amssymb, graphicx, booktabs, titlesec, caption}
-\usepackage{tikz}  % double border
-\usepackage{array} % certificate page , align table content also in center
+\usepackage{amsmath, amssymb, graphicx, booktabs, titlesec, tabularx, longtable, array, multirow}
+\usepackage{tikz}
+\usepackage{fix-cm}
+\usepackage{listings}
+\usepackage[labelfont=bf, labelsep=colon]{caption}
+\usepackage[chapter]{algorithm}
+\captionsetup[algorithm]{labelsep=colon}
+\captionsetup[figure]{name=Figure}
+\captionsetup[table]{name=Table}
+\usepackage{algorithmic}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage[nottoc,notlof,notlot]{tocbibind}
+\usepackage{tocloft}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
 
-\usepackage{fix-cm} % allow arbitrary scaling
+% ==============================================================================
+% TOC, LOF, LOT FORMATTING (Matches .docx template)
+% ==============================================================================
+% 1. Center TOC, LOF, LOT headings cleanly (overrides \justifying)
+\renewcommand{\cfttoctitlefont}{\hspace*{\fill}\large\bfseries}
+\renewcommand{\cftaftertoctitle}{\hspace*{\fill}}
+\renewcommand{\cftloftitlefont}{\hspace*{\fill}\large\bfseries}
+\renewcommand{\cftafterloftitle}{\hspace*{\fill}}
+\renewcommand{\cftlottitlefont}{\hspace*{\fill}\large\bfseries}
+\renewcommand{\cftafterlottitle}{\hspace*{\fill}}
 
-\usepackage{lipsum} % dummy content , placeholder
+% 2. Format Chapters in TOC as "CHAPTER 1: INTRODUCTION .......... 1" (regular weight + dots)
+\renewcommand{\cftchappresnum}{CHAPTER }
+\renewcommand{\cftchapaftersnum}{:\ }
+\setlength{\cftchapnumwidth}{5.9em}
+\renewcommand{\cftchapfont}{\normalfont}
+\renewcommand{\cftchappagefont}{\normalfont}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforechapskip}{0.35em}
 
-\graphicspath{ {./img/} } % common path for images
+% 3. Add "Figure " prefix and ":" suffix in List of Figures
+\renewcommand{\cftfigpresnum}{Figure }
+\renewcommand{\cftfigaftersnum}{:\ }
+\setlength{\cftfignumwidth}{5.9em}
+\setlength{\cftfigindent}{0em}
 
-% rename Contents to INDEX (TABLE OF CONTENT)
-\renewcommand{\contentsname}{INDEX (TABLE OF CONTENT)}
+% 4. Add "Table " prefix and ":" suffix in List of Tables
+\renewcommand{\cfttabpresnum}{Table }
+\renewcommand{\cfttabaftersnum}{:}
+\setlength{\cfttabnumwidth}{4.3em}
+\setlength{\cfttabindent}{0em}
 
-% rename List of Tables to LIST OF TABLES
-\renewcommand{\listtablename}{LIST OF TABLES}
+% --- List Indentation ---
+\setlist[itemize]{leftmargin=2em, labelsep=0.5em}
+\setlist[enumerate]{leftmargin=2em, labelsep=0.5em}
 
-% rename List of Figures to LIST OF FIGURES
-\renewcommand{\listfigurename}{LIST OF FIGURES}
+% ==============================================================================
+% PROJECT DETAILS FORM (Fill in once — auto-populates throughout the report)
+% ==============================================================================
+\newcommand{\ProjectTitle}{Project Title}
+\newcommand{\Branch}{Computer Science and Engineering}
+\newcommand{\BranchUpper}{COMPUTER SCIENCE AND ENGINEERING}
+\newcommand{\AcademicYear}{2026--27}
+\newcommand{\GuideName}{Guide Name}
+\newcommand{\GuideDesignation}{Designation}
+\newcommand{\HODName}{Dr. Manjula Ramannavar}
+\newcommand{\PrincipalName}{Dr. M. S. Patil}
+\newcommand{\CoordinatorName}{Dr. Shrikant Tangade}
 
-% Heading Font Sizes & Justification
-% Chapter Number (16pt, Left-to-Right Justified). Title (18pt, Centered).
-\titleformat{\chapter}[display]
-{\bfseries}
-{\fontsize{16}{19}\selectfont CHAPTER \thechapter}
-{1ex}
-{\fontsize{18}{22}\selectfont\filcenter}
+% Team Members (Comment out unused rows in 01_title, 02_certificate, etc. if < 4)
+\newcommand{\StudentOneName}{Student 1 Full Name}
+\newcommand{\StudentOneUSN}{2HB24CS001}
+\newcommand{\StudentTwoName}{Student 2 Full Name}
+\newcommand{\StudentTwoUSN}{2HB24CS002}
+\newcommand{\StudentThreeName}{Student 3 Full Name}
+\newcommand{\StudentThreeUSN}{2HB24CS003}
+\newcommand{\StudentFourName}{Student 4 Full Name}
+\newcommand{\StudentFourUSN}{2HB24CS004}
 
-% Section/Subsection Headings (16pt, Left Justified)
+% 4-5 Keywords separated by commas
+\newcommand{\ProjectKeywords}{Keyword 1, Keyword 2, Keyword 3, Keyword 4}
+% ==============================================================================
+
+\graphicspath{ {./img/} }
+\emergencystretch 2em
+
+% --- Heading Styles matching .docx ---
+\usepackage{fancyhdr}
+
+% --- Running Header & Footer for Arabic Body Pages (Matches .docx) ---
+\fancypagestyle{bodypage}{
+	\fancyhf{}
+	\fancyhead[R]{\small\textit{\textcolor{gray}{\ProjectTitle}}}
+	\fancyfoot[L]{\small\textcolor{gray}{Dept. of \Branch, AMBIT, Belagavi \textbar\ \AcademicYear}}
+	\fancyfoot[R]{\small\textcolor{gray}{Page \thepage}}
+	\renewcommand{\headrulewidth}{0.4pt}
+	\renewcommand{\footrulewidth}{0.4pt}
+	\renewcommand{\headrule}{\hbox to\headwidth{\color{gray}\leaders\hrule height \headrulewidth\hfill}}
+	\renewcommand{\footrule}{\hbox to\headwidth{\color{gray}\leaders\hrule height \footrulewidth\hfill}}
+}
+
+% --- Single-Line Chapter & Tighter Section Headings ---
+\titleformat{\chapter}[block]
+{\fontsize{16}{20}\selectfont\bfseries\filcenter}
+{CHAPTER \thechapter:\ }
+{0pt}
+{\MakeUppercase}
+
 \titleformat{\section}
-{\fontsize{16}{19}\selectfont\bfseries\filright}{\thesection}{1em}{}
+{\fontsize{14}{17}\selectfont\bfseries\filright}{\thesection}{0.5em}{}
 
-% Subsection Heading (14pt, Left Justified)
 \titleformat{\subsection}
-{\fontsize{14}{17}\selectfont\bfseries\filright}{\thesubsection}{1em}{}
+{\fontsize{12}{15}\selectfont\bfseries\filright}{\thesubsection}{0.5em}{}
 
-% Caption Style (Chapter-wise, e.g., Fig. 2.1, Table 3.1)
-\usepackage[labelfont=bf]{caption}
-\captionsetup[figure]{name=Fig., labelsep=space} % e.g., Fig. 2.1 Block diagram
-\captionsetup[table]{name=Table, labelsep=space}
+% --- Code Block Style ---
+\lstset{
+	basicstyle=\ttfamily\small,
+	breaklines=true,
+	frame=single,
+	numbers=left,
+	numberstyle=\tiny,
+	showstringspaces=false, % Hides the ␣ symbols inside strings
+	tabsize=4
+}
 
+% --- IEEE Bibliography ---
 \usepackage[backend=biber, style=ieee, sorting=none]{biblatex}
 \addbibresource{bib/references.bib}
 
-\usepackage{longtable}
-
-\usepackage[nottoc]{tocbibind}
-
-\usepackage{algorithm}
-
-\usepackage{algorithmic}
-
-\usepackage{xurl} % Allows long URLs in Table to break cleanly at any character
-
-\usepackage[hidelinks]{hyperref}
-
-\emergencystretch 2em % Prevents overfull right-margin boxes from unbreakable \texttt commands
-
-\usepackage{tabularx}
-
 \begin{document}
-	\justifying % Body text must be justified
-	
-	% certificate pages , front matter , numbered in Roman
-
+	\justifying
 	\pagenumbering{roman}
 	
+	% Front Matter
 	\include{cert cov dcl ack abs/01_title.tex}
-	
 	\include{cert cov dcl ack abs/02_certificate.tex}
-	
 	\include{cert cov dcl ack abs/03_student_declaration.tex}
-	
 	\include{cert cov dcl ack abs/04_acknowledgments.tex}
-	
 	\include{cert cov dcl ack abs/05_abstract.tex}
 	
+	% Lists (Exact order from .docx)
+	\renewcommand{\contentsname}{TABLE OF CONTENTS}
 	\tableofcontents
-	
-	\listoftables
-	
-	\listoffigures
-	
-	% Nomenclature/Abbreviations
-	\include{chapter/00_abbr.tex}
-	
-	% main body , Numbered in Arabic
 	\clearpage
+	
+	\renewcommand{\listfigurename}{LIST OF FIGURES}
+	\listoffigures
+	\clearpage
+	
+	\renewcommand{\listtablename}{LIST OF TABLES}
+	\listoftables
+	\clearpage
+	
+	% Main Chapters (1 to 8)
 	\pagenumbering{arabic}
-	
-	
+	\pagestyle{bodypage}
+	\makeatletter
+	\let\ps@plain\ps@bodypage
+	\makeatother
+
 	\include{chapter/01_introduction.tex}
+	\include{chapter/02_literature_survey.tex}
+	\include{chapter/03_system_requirements.tex}
+	\include{chapter/04_system_design.tex}
+	\include{chapter/05_implementation.tex}
+	\include{chapter/06_testing.tex}
+	\include{chapter/07_results_and_snapshots.tex}
+	\include{chapter/08_conclusion.tex}
 	
-	\include{chapter/02_review_of_literature.tex}
+	% References
+	\clearpage
+	\renewcommand{\bibname}{REFERENCES}
+	\printbibliography[heading=bibintoc, title={REFERENCES}]
 	
-	\include{chapter/03_algorithms_and_methodologies.tex}
+	% Appendix
+	\clearpage
+	\appendix
+	\renewcommand{\thefigure}{A.\arabic{figure}}
+	\renewcommand{\thetable}{A.\arabic{table}}
+	\setcounter{figure}{0}
+	\setcounter{table}{0}
+	\include{chapter/09_appendix.tex}	
 	
-	\include{chapter/04_results_and_discussions.tex}
-	
-	\include{chapter/05_conclusion_and_future_work.tex}	
-
-	\include{chapter/references.tex}	
-
 \end{document}
