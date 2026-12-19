@@ -1,0 +1,98 @@
+\chapter{RESULTS AND DISCUSSIONS}
+
+% TODO: Briefly introduce what is presented in this chapter (live deployment links, quantitative metrics, output screenshots, and test results).
+\noindent This chapter presents the experimental evaluation, live deployment artifacts, quantitative performance metrics, functional test cases, and user interface outputs of the implemented Mini Project.
+
+\section{Experimental Setup and Live Project Artifacts}
+
+% TODO: Update Table 4.1 with your team's actual GitHub repository, dataset link, and live demo URLs (Streamlit, Gradio, Hugging Face, Vercel/Render, etc.). Remove rows that do not apply.
+\noindent To ensure reproducibility and ease of verification, the complete source code, trained models, datasets, and interactive demo interfaces have been hosted online. Table~\ref{tab:live_links} lists the project artifacts and live URLs.
+
+\begin{table}[h]
+	\centering
+	\caption{Project repositories, datasets, and live deployment links.}
+	\label{tab:live_links}
+	\begin{tabularx}{\textwidth}{p{0.28\textwidth} >{\raggedright\arraybackslash}X}		
+		\toprule
+		\textbf{Artifact / Platform} & \textbf{Live URL / Repository Link} \\
+		\midrule
+		\textbf{GitHub Repository} & \url{https://github.com/<username>/<project-repo>} \\
+		\midrule
+		\textbf{Kaggle Dataset / Notebook} & \url{https://kaggle.com/<username>/<dataset-or-notebook>} \\
+		\midrule
+		\textbf{Hugging Face Model / Space} & \url{https://huggingface.co/<username>/<space-name>} \\
+		\midrule
+		\textbf{Streamlit / Gradio Live App} & \url{https://<app-name>.streamlit.app} \textit{(or Gradio link)} \\
+		\midrule
+		\textbf{Deployed Web / Cloud URL} & \url{https://<project-domain>.vercel.app} \textit{(if applicable)} \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\section{Quantitative Performance Evaluation}
+
+% TODO: Present your experimental metrics (e.g., Accuracy, Precision, Recall, F1-Score, RMSE, Response Latency, or Hardware Power/Throughput).
+% Adapt Table 4.2 to compare your baseline models/methods against your final proposed model or system.
+\noindent The implemented system was evaluated using standard quantitative metrics. Table~\ref{tab:perf_metrics} compares the performance across different models or configurations tested during development.
+
+\begin{table}[h]
+	\centering
+	\caption{Quantitative performance comparison of evaluated models / configurations.}
+	\label{tab:perf_metrics}
+	\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X c c c >{\centering\arraybackslash}p{0.18\textwidth}}
+		\toprule
+		\textbf{Model / Configuration} & \textbf{Accuracy (\%)} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-Score / Latency} \\
+		\midrule
+		\textless Baseline Model 1\textgreater & \textless XX.X\textgreater & \textless 0.XX\textgreater & \textless 0.XX\textgreater & \textless 0.XX / XX ms\textgreater \\
+		\midrule
+		\textless Baseline Model 2\textgreater & \textless XX.X\textgreater & \textless 0.XX\textgreater & \textless 0.XX\textgreater & \textless 0.XX / XX ms\textgreater \\
+		\midrule
+		\textbf{\textless Implemented Final System \textgreater} & \textbf{\textless XX.X\textgreater} & \textbf{\textless 0.XX\textgreater} & \textbf{\textless 0.XX\textgreater} & \textbf{\textless 0.XX / XX ms\textgreater} \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\section{System Outputs and Functional Testing}
+
+% TODO: Include screenshots of your Streamlit/Gradio/Web UI, Confusion Matrix/ROC curve, Hardware Prototype setup, or SHAP/XAI explanation plots.
+\noindent Figure~\ref{fig:output_ui} illustrates the primary user interface and output screen of the working system during live testing.
+
+\begin{figure}[h]
+	\centering
+	% TODO: Save your output screenshot in img/output_screen.png
+	\fbox{
+			\includegraphics[width=0.88\linewidth]{output_screen.png}
+		 }
+	\caption{Working output screenshot of the implemented system interface.}
+	\label{fig:output_ui}
+\end{figure}
+
+% TODO: Document 3--5 key functional test cases verifying input validation, core processing, and alert/output generation.
+\noindent Table~\ref{tab:test_cases} summarizes the functional test cases executed to validate system reliability.
+
+\begin{table}[h]
+	\centering
+	\caption{Summary of functional test cases and validation results.}
+	\label{tab:test_cases}
+	\begin{tabularx}{\textwidth}{p{0.09\textwidth} >{\raggedright\arraybackslash}p{0.22\textwidth} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X c}		
+		\toprule
+		\textbf{Test ID} & \textbf{Test Scenario} & \textbf{Input Provided} & \textbf{Expected Output} & \textbf{Status} \\
+		\midrule
+		TC-01 & Normal / Valid Input & \textless Valid sample / normal reading\textgreater & \textless Accurate prediction / normal status\textgreater & Pass \\
+		\midrule
+		TC-02 & Anomaly / Threat / Edge Case & \textless Malicious URL / fault condition\textgreater & \textless Alert triggered with explanation\textgreater & Pass \\
+		\midrule
+		TC-03 & Invalid / Empty Input & \textless Null / malformed input\textgreater & \textless Graceful error prompt displayed\textgreater & Pass \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\section{Discussion}
+
+% TODO: Analyze WHY your proposed approach performed well and discuss trade-offs across your domain:
+% * Machine Learning: Discuss feature importance, class imbalance handling, and confusion matrix error patterns.
+% * Hardware + ML (AIoT): Discuss sensor calibration accuracy, edge inference speed, power consumption, and network reliability.
+% * Software Engineering: Discuss API response times, database query efficiency, concurrency, and user feedback.
+% * Cybersecurity: Discuss false-positive vs. false-negative trade-offs and how SHAP/XAI explanations improve analyst trust.
+\noindent The experimental findings confirm that \textless summarize your primary technical takeaway, e.g., combining feature engineering with ensemble/deep learning significantly improved detection accuracy while maintaining low inference latency\textgreater. Compared to baseline approaches, the proposed system provides improved reliability, usability, and real-time responsiveness.
+

@@ -1,0 +1,142 @@
+\chapter{ALGORITHMS AND METHODOLOGIES}
+
+% TODO: Briefly summarize the contents of this chapter (system architecture, requirements, dataset/inputs, algorithms, and implementation steps).
+\noindent This chapter presents the overall system architecture, hardware and software requirements, data preprocessing pipeline, core algorithms, and implementation methodology adopted for the proposed Mini Project.
+
+\section{System Architecture and Workflow}
+
+% TODO: Describe the end-to-end architecture of your system (input -> processing/model/hardware -> backend/security engine -> output/UI).
+% Place your system architecture or flowchart image inside the img/ folder and uncomment \includegraphics below.
+\noindent The proposed system follows a modular architecture designed to transform raw inputs into actionable outputs efficiently. Figure~\ref{fig:sys_arch} illustrates the complete end-to-end workflow of the proposed system.
+
+\begin{figure}[t]
+	\centering
+	% TODO: Save your block diagram / flowchart in img/system_architecture.png
+	\fbox{
+			\includegraphics[width=0.90\linewidth]{system_architecture.png}
+		 }
+	\caption{System architecture and end-to-end workflow of the proposed mini project.}
+	\label{fig:sys_arch}
+\end{figure}
+
+\section{Hardware and Software Requirements}
+
+% TODO: Customize Table 3.1 to list the exact hardware components (if any) and software tools/libraries used in your project.
+\noindent Table~\ref{tab:req_spec} outlines the minimum hardware and software specifications required to develop, deploy, and test the system.
+
+\begin{table}[h]
+	\centering
+	\caption{Hardware and software specifications.}
+	\label{tab:req_spec}
+	\begin{tabularx}{\textwidth}{p{0.26\textwidth} >{\raggedright\arraybackslash}X}
+		\toprule
+		\textbf{Category} & \textbf{Specification / Tools Used} \\
+		\midrule
+		\textbf{Computing Hardware} & \textless e.g., Intel Core i5 / Ryzen 5 Processor, 8 GB RAM, 256 GB SSD (or Google Colab GPU)~\cite{colab2026}\textgreater \\
+		\midrule
+		\textbf{Embedded Hardware} \newline \textit{(If applicable)} & \textless e.g., ESP32 / Arduino Uno~\cite{esp32_2026, arduino2026}, MPU6050 / Ultrasonic / Camera Sensor, Power Supply\textgreater \\
+		\midrule
+		\textbf{Operating System} & \textless e.g., Ubuntu 22.04 LTS / Windows 11 / Kali Linux~\cite{kalilinux2026}\textgreater \\
+		\midrule
+		\textbf{Programming Languages} & \textless e.g., Python 3.10, C/C++, JavaScript, HTML5/CSS3, SQL\textgreater \\
+		\midrule
+		\textbf{Frameworks \& Libraries} & \textless e.g., TensorFlow~\cite{abadi2016tensorflow}, PyTorch~\cite{paszke2019pytorch}, Scikit-learn, React/Node.js, SHAP~\cite{lundberg2017shap}\textgreater \\
+		\midrule
+		\textbf{Platforms \& Tools} & \textless e.g., VS Code, Arduino IDE, GitHub~\cite{github2026}, Docker~\cite{merkel2014docker}, OWASP ZAP~\cite{owasp2026}\textgreater \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+
+\section{Dataset / Input Specification and Preprocessing}
+
+% TODO: Describe your data source, database schema, sensor input signals, or network packet captures, along with preprocessing steps.
+\noindent \textbf{Data Source / Input Acquisition:} \textless Describe where your dataset was obtained (e.g., Kaggle~\cite{kaggle2026}, UCI Repository, real-time sensor readings, user form inputs, or network traffic logs), including total records, number of features, and target classes.\textgreater
+
+\noindent \textbf{Preprocessing and Feature Engineering:} Prior to model training or core execution, raw inputs undergo the following cleaning and transformation steps:
+\begin{itemize}
+	\item \textbf{Data Cleaning:} \textless e.g., Handling missing values, removing duplicate records, filtering sensor noise, or sanitizing user inputs.\textgreater
+	\item \textbf{Normalization / Encoding:} \textless e.g., Min-Max scaling, StandardScaler, one-hot encoding, image resizing, or URL/packet lexical feature extraction.\textgreater
+	\item \textbf{Data Splitting / Partitioning:} \textless e.g., Splitting into 80\% training and 20\% testing sets using stratified sampling to preserve class balance.\textgreater
+\end{itemize}
+
+\section{Proposed Methodologies and Module Design}
+
+% TODO: Keep and expand the subsection(s) matching your project domain, and remove/comment out the unused domain blocks.
+
+\subsection{Module Overview (Core Design)}
+\noindent The system is decomposed into cohesive functional modules following structured engineering principles~\cite{pressman2019se}:
+\begin{enumerate}
+	\item \textbf{Input / Acquisition Module:} Captures and validates incoming \textless data / sensor telemetry / HTTP requests / network traffic\textgreater.
+	\item \textbf{Processing / Intelligence Engine:} Executes the core \textless ML inference / edge control logic / business logic / threat classification\textgreater.
+	\item \textbf{Visualization / Output Module:} Displays predictions, alerts, analytics, or reports to the end user via \textless dashboard / web UI / serial monitor\textgreater.
+\end{enumerate}
+
+% ==============================================================================
+% DOMAIN-SPECIFIC METHODOLOGY BLOCKS - Keep relevant block(s), delete others:
+% ==============================================================================
+
+\subsection{Domain-Specific Implementation Details}
+
+\noindent \textbf{Option A — Machine Learning / Deep Learning:} Model training is formulated as a supervised learning task~\cite{bishop2006}. Baseline classifiers (e.g., Random Forest~\cite{breiman2001rf}, XGBoost~\cite{chen2016xgboost}) and deep neural architectures (e.g., CNN / ResNet~\cite{he2016resnet}) are trained using cross-entropy or mean-squared loss optimization. Hyperparameters such as learning rate, batch size, and regularization are tuned via validation experiments.
+
+\noindent \textbf{Option B — Hardware and Machine Learning (AIoT):} Edge sensors interface with the microcontroller~\cite{esp32_2026} over \textless I2C / SPI / UART / ADC\textgreater\ protocols to sample physical parameters at fixed intervals. Lightweight inference is performed either directly on the edge device using TinyML~\cite{warden2019tinyml} or offloaded via \textless MQTT / HTTP\textgreater\ to a cloud server for real-time anomaly alerting.
+
+\noindent \textbf{Option C — Software Engineering (Full-Stack / Cloud):} The application follows a modular multi-tier architecture (Presentation, Application Logic, and Database layers) utilizing RESTful APIs~\cite{fielding2000rest}. Role-based authentication, relational/NoSQL schema normalization, and containerized deployment~\cite{merkel2014docker} ensure maintainability and concurrent scalability.
+
+\noindent \textbf{Option D — Cybersecurity and Explainable AI:} Incoming URLs, files, or network packets are inspected against security rules~\cite{owasp2026} and passed through a trained threat classifier. To overcome black-box opacity, SHapley Additive exPlanations (SHAP)~\cite{lundberg2017shap} compute feature-level attribution scores, highlighting the exact indicators responsible for flagging a malicious event.
+
+\section{Algorithms and Mathematical Formulation}
+
+% TODO: Replace or adapt the equations below with the core formula, scoring function, or evaluation metric used in your project.
+\noindent Given $n$ extracted input features $x_1, x_2, \dots, x_n$ with corresponding importance weights $w_1, w_2, \dots, w_n$ and bias $b$, the system computes a decision score $S$ as shown in Equation~(\ref{eq:linear_score}):
+\begin{equation}
+	S = \sum_{i=1}^{n} w_i x_i + b
+	\label{eq:linear_score}
+\end{equation}
+Based on a predefined threshold $T$, the final binary decision or alert status $Y$ is determined by Equation~(\ref{eq:decision_rule}):
+\begin{equation}
+	Y = \begin{cases} 
+		1 \text{ (Positive / Alert / Active)}, & \text{if } S \geq T \\ 
+		0 \text{ (Normal / Safe / Inactive)}, & \text{if } S < T 
+	\end{cases}
+	\label{eq:decision_rule}
+\end{equation}
+
+% TODO: Update the steps in Algorithm 1 to reflect your project's step-by-step logic.
+\noindent Algorithm~\ref{alg:simple_workflow} outlines the step-by-step execution workflow of the proposed system.
+
+\begin{algorithm}[h]
+	\caption{Proposed System Step-by-Step Workflow}
+	\label{alg:simple_workflow}
+	\begin{algorithmic}[1]
+		\STATE \textbf{Input:} Raw input data (dataset record, sensor reading, user request, or URL/packet)
+		\STATE \textbf{Output:} Final prediction, system response, or alert notification
+		\STATE Load system configuration, trained model, and threshold value $T$
+		\STATE Read raw input from the user interface, file, or hardware sensor
+		\STATE Clean and preprocess the input (remove noise/missing values and scale features)
+		\STATE Compute the decision score $S$ or model prediction using the processed features
+		\IF{$S \geq T$}
+		\STATE Flag alert / positive result and notify the user on the dashboard
+		\ELSE
+		\STATE Display normal status and log the transaction
+		\ENDIF
+		\STATE \textbf{Return} final output and summary report
+	\end{algorithmic}
+\end{algorithm}
+
+\section{Implementation and Execution Procedure}
+
+% TODO: Customize the steps below to match how your team sets up, builds, and runs your project.
+\noindent The step-by-step procedure to set up and execute the implemented system is outlined below:
+\begin{enumerate}
+	\item \textbf{Project Setup:} Create or clone the project workspace in VS Code (or open the notebook in Google Colab~\cite{colab2026}) and organize folders for source code, datasets/assets, and configuration files.
+	\item \textbf{Installing Dependencies:} Install Python libraries using \texttt{pip install} with \texttt{requirements.txt}, install web dependencies via \texttt{npm install}, or add board libraries in Arduino IDE~\cite{arduino2026}.
+	\item \textbf{Model Training / Hardware Flashing / Backend Setup:}
+	\begin{itemize}
+		\item \textit{For ML / Cybersecurity:} Run the preprocessing and model training script to generate and save the trained model file (\texttt{.pkl} or \texttt{.h5}).
+		\item \textit{For Hardware + ML:} Connect sensors to the ESP32/Arduino board~\cite{esp32_2026}, configure Wi-Fi/serial settings, and upload the firmware sketch.
+		\item \textit{For Software Engineering:} Initialize the database schema and start the local backend server.
+	\end{itemize}
+	\item \textbf{Running and Testing:} Launch the application or dashboard, provide sample test inputs (or live sensor/network data), and verify the generated predictions, outputs, or alerts.
+\end{enumerate}

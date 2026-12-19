@@ -1,0 +1,132 @@
+
+
+
+
+
+% ==============================================================================
+% IMPORTANT: Read readme.md for step-by-step instructions before editing!
+% ==============================================================================
+
+
+
+
+
+% Typing on one side only
+\documentclass[12pt, a4paper, oneside]{report}
+
+% Times New Roman
+\usepackage{times}
+
+% Margins (Left 1.25", Right 1", Top/Bottom 0.75")
+\usepackage[left=1.25in, right=1in, top=0.75in, bottom=0.75in]{geometry}
+
+% 1.5 Spacing & Justified Text
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{ragged2e}
+
+% Required Packages
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb, graphicx, booktabs, titlesec, caption}
+\usepackage{tikz}  % double border
+\usepackage{array} % certificate page , align table content also in center
+
+\usepackage{fix-cm} % allow arbitrary scaling
+
+\usepackage{lipsum} % dummy content , placeholder
+
+\graphicspath{ {./img/} } % common path for images
+
+% rename Contents to INDEX (TABLE OF CONTENT)
+\renewcommand{\contentsname}{INDEX (TABLE OF CONTENT)}
+
+% rename List of Tables to LIST OF TABLES
+\renewcommand{\listtablename}{LIST OF TABLES}
+
+% rename List of Figures to LIST OF FIGURES
+\renewcommand{\listfigurename}{LIST OF FIGURES}
+
+% Heading Font Sizes & Justification
+% Chapter Number (16pt, Left-to-Right Justified). Title (18pt, Centered).
+\titleformat{\chapter}[display]
+{\bfseries}
+{\fontsize{16}{19}\selectfont CHAPTER \thechapter}
+{1ex}
+{\fontsize{18}{22}\selectfont\filcenter}
+
+% Section/Subsection Headings (16pt, Left Justified)
+\titleformat{\section}
+{\fontsize{16}{19}\selectfont\bfseries\filright}{\thesection}{1em}{}
+
+% Subsection Heading (14pt, Left Justified)
+\titleformat{\subsection}
+{\fontsize{14}{17}\selectfont\bfseries\filright}{\thesubsection}{1em}{}
+
+% Caption Style (Chapter-wise, e.g., Fig. 2.1, Table 3.1)
+\usepackage[labelfont=bf]{caption}
+\captionsetup[figure]{name=Fig., labelsep=space} % e.g., Fig. 2.1 Block diagram
+\captionsetup[table]{name=Table, labelsep=space}
+
+\usepackage[backend=biber, style=ieee, sorting=none]{biblatex}
+\addbibresource{bib/references.bib}
+
+\usepackage{longtable}
+
+\usepackage[nottoc]{tocbibind}
+
+\usepackage{algorithm}
+
+\usepackage{algorithmic}
+
+\usepackage{xurl} % Allows long URLs in Table to break cleanly at any character
+
+\usepackage[hidelinks]{hyperref}
+
+\emergencystretch 2em % Prevents overfull right-margin boxes from unbreakable \texttt commands
+
+\usepackage{tabularx}
+
+\begin{document}
+	\justifying % Body text must be justified
+	
+	% certificate pages , front matter , numbered in Roman
+
+	\pagenumbering{roman}
+	
+	\include{cert cov dcl ack abs/01_title.tex}
+	
+	\include{cert cov dcl ack abs/02_certificate.tex}
+	
+	\include{cert cov dcl ack abs/03_student_declaration.tex}
+	
+	\include{cert cov dcl ack abs/04_acknowledgments.tex}
+	
+	\include{cert cov dcl ack abs/05_abstract.tex}
+	
+	\tableofcontents
+	
+	\listoftables
+	
+	\listoffigures
+	
+	% Nomenclature/Abbreviations
+	\include{chapter/00_abbr.tex}
+	
+	% main body , Numbered in Arabic
+	\clearpage
+	\pagenumbering{arabic}
+	
+	
+	\include{chapter/01_introduction.tex}
+	
+	\include{chapter/02_review_of_literature.tex}
+	
+	\include{chapter/03_algorithms_and_methodologies.tex}
+	
+	\include{chapter/04_results_and_discussions.tex}
+	
+	\include{chapter/05_conclusion_and_future_work.tex}	
+
+	\include{chapter/references.tex}	
+
+\end{document}
