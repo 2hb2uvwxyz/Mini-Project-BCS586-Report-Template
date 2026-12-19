@@ -6,13 +6,18 @@ This template follows the **VTU Project Report Formatting Guidelines** (A4, Time
 
 ## Where to Edit & Compile
 
-1. **Prism (Recommended for Fast, Unlimited Compiles):**
-* Open the shared **Prism** template link and duplicate/clone the project for your team.
-* **Important Deadline Notice:** **Prism will shut down on December 31, 2026.** Download your complete `.zip` source folder and final `.pdf` from Prism well before **31 Dec 2026** so you do not lose your files.
-2. **Overleaf (Permanent Cloud Backup):**
-* You can also import the `.zip` into **Overleaf** (note: Overleaf's free tier enforces compile-time limits, so avoid recompiling unnecessarily on every single character edit).
+1. **LetX (Recommended Cloud Editor — Free Unlimited Collaborators):**
+   - Download this repository as a `.zip` (**Code -> Download ZIP**).
+   - Sign in at [LetX](https://letx.app), click **+ New Project -> Upload project as zip**, and upload the `.zip` file.
+   - Click **Share** to invite all team members to edit simultaneously in real time (free plan includes unlimited collaborators and 40 compiles/day).
+   - Use the built-in **Lexi** assistant at the bottom of the editor to help format tables, verify citations, or resolve build errors.
+
+2. **Overleaf (Alternative Cloud Backup):**
+   - Import the same `.zip` into **Overleaf** (note: Overleaf's free tier limits projects to 1 collaborator and enforces compile-time limits).
+
 3. **Offline Backup (TeXstudio):**
-* The template compiles cleanly offline in **TeXstudio** using `pdfLaTeX` + `Biber` (same configuration as during LaTeX lab).
+   - Compiles offline in **TeXstudio** using `pdfLaTeX` + `Biber`.
+
 
 ---
 
