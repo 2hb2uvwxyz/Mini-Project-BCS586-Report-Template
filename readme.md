@@ -5,7 +5,6 @@ This template follows the **VTU Project Report Formatting Guidelines** (A4, Time
 ---
 
 ## Where to Edit & Compile
-## Where to Edit & Compile
 
 1. **LetX (Recommended Online Editor — Free Unlimited Collaborators):**
    - **Option A (Import from GitHub):** Click **Fork** at the top-right of this GitHub page, sign in at [LetX](https://letx.app), click **+ New -> From GitHub**, and select your forked repository.
