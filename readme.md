@@ -1,6 +1,6 @@
-# VTU Mini Project (BCS586) LaTeX Report Template — AMBIT, Belagavi
+# VTU Mini Project (BCS586) LaTeX Report Template
 
-This repository provides a ready-to-compile LaTeX report template formatted strictly to **Visvesvaraya Technological University (VTU)** and **Anuvartik Mirji Bharatesh Institute of Technology (AMBIT), Belagavi** V Semester Mini Project standards.
+A modular, ready-to-compile LaTeX report template formatted to **Visvesvaraya Technological University (VTU)** V Semester Mini Project standards.
 
 * **Paper & Typography:** A4 size, Times New Roman 12pt, 1.5 line spacing (double spacing on Certificate & Declaration).
 * **Margins:** Left `1.25"`, Right `1.00"`, Top `0.75"`, Bottom `0.75"`.
@@ -8,18 +8,14 @@ This repository provides a ready-to-compile LaTeX report template formatted stri
 
 ---
 
-## 1. Quick Start (Free Online Setup on LetX)
+## 1. Quick Start
 
-No local LaTeX installation is required. You can edit and compile collaboratively in your browser using **[LetX](https://letx.app)**:
+You can compile this template locally (TeXstudio, VS Code + LaTeX Workshop) or in any browser-based collaborative LaTeX editor such as **[LetX](https://letx.app "letx.app")**:
 
-1. At the top of this GitHub page, click **Code → Download ZIP**.
-2. Sign in to **[LetX](https://letx.app)** and click **New Project → Upload a zip** to upload the downloaded archive.
-3. Click **Share** inside LetX to invite all team members (supports unlimited real-time collaborators on the free tier).
-4. Click **Recompile** to generate the PDF.
-
-### Tips for Managing Free Compile & AI Limits (4-Member Teams)
-* **Batch Your Edits:** Edit multiple `.tex` files or an entire section before clicking **Recompile**, rather than recompiling after every small line edit (free accounts receive 40 compiles/day).
-* **Rotating `.zip` Backup Strategy:** If one teammate reaches their daily compile or Lexi AI prompt limit, click **Menu → Download ZIP** in LetX. Another teammate can log into their own free LetX account, click **New Project → Upload a zip**, and continue right where the previous member left off.
+1. Click **Code → Download ZIP** at the top of this repository.
+2. Upload the `.zip` archive into your online LaTeX editor (e.g., **New Project → Upload a zip** on [LetX](https://letx.app "letx.app")) or extract it locally.
+3. Invite your teammates via the editor's **Share** option to collaborate in real time.
+4. Set `report_main.tex` as the root document and compile (using `pdfLaTeX` + `Biber`).
 
 ---
 
@@ -46,4 +42,4 @@ Mini-Project-BCS586-Report-Template/
 │   ├── 07_results_and_snapshots.tex # Chapter 7: Results and Snapshots
 │   ├── 08_conclusion.tex            # Chapter 8: Conclusion and Future Enhancement
 │   └── 09_appendix.tex              # Appendix: Application Snapshots
-└── img/                             # Logos, diagrams, graphs, and UI screenshots
+└── img/                             # Institution logos, diagrams, graphs, and screenshots
