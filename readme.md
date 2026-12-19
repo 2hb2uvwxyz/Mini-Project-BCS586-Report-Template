@@ -1,4 +1,4 @@
-# VTU Mini Project Report (BCS586) — Official LaTeX Template
+# VTU Mini Project Report (BCS586) — LaTeX Template
 
 This template follows the **VTU Project Report Formatting Guidelines** (A4, Times New Roman 12pt, 1.5 line spacing, Left margin 1.25", Right margin 1", Top/Bottom margins 0.75") and some guidelines for projects across **Machine Learning**, **Hardware + ML (AIoT)**, **Software Engineering**, and **Cybersecurity**.
 
